@@ -15,7 +15,7 @@ and Duo, and I'm focused on cloud administration and automating IT operations.
 **Networking & ops:** Cisco Meraki · DNS/DHCP/VPN · Wireshark · ServiceNow · Grafana
 
 ### Featured work
-**[Atlantic Helpers](https://atlantichelpers.com)**: React Native/TypeScript/Firebase marketplace app with
+**[Atlantic Helpers](https://atlantichelper.com/)**: React Native/TypeScript/Firebase marketplace app with
 role-based access control (Firebase custom claims and Firestore security rules) and separate
 dev/staging/prod environments. Happy to walk through the architecture in an interview.
 
